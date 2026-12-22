@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#0E6E6A"/>
+  <!-- back card -->
+  <rect x="150" y="128" width="236" height="168" rx="22" fill="#9FD3CC" transform="rotate(-8 268 212)"/>
+  <!-- front card -->
+  <rect x="126" y="196" width="260" height="188" rx="24" fill="#F2F4F1"/>
+  <rect x="160" y="246" width="128" height="22" rx="11" fill="#1C2730"/>
+  <rect x="160" y="290" width="186" height="16" rx="8" fill="#9AA6AD"/>
+  <rect x="160" y="320" width="146" height="16" rx="8" fill="#9AA6AD"/>
+</svg>
